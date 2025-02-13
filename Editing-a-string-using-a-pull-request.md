@@ -1,8 +1,6 @@
-# Editing a string using a pull request
-
 We use pull requests to prevent issues if more than one person is working on a string, and to help us track what is happening. 
 
-## Create a branch for you to work on
+# Create a branch for you to work on
 
 This creates your own "copy" of the file, which will be merged with the main version once you are done.
 
@@ -28,7 +26,7 @@ Features useful to know about:
 * g) Use the "tab" key to get nice neat indenting of the code
 ![image](https://github.com/user-attachments/assets/4e797017-636f-43ab-b1ae-5b4e37f0a0e7) 
 
-## How to save your changes (commit)
+# How to save your changes (commit)
 
 Once you have edited, you will see that a yellow number will appear on the branch symbol to the far left - the number of files you have changed during this session. When you are finished, click on that symbol and it will open the menu to make a commit (save your changes and push them to the branch). You will see a text field, and the files you have changed listed below. 
 
@@ -44,7 +42,7 @@ If you want to make more changes, just keep working in the files (the tabs will 
 To go and check back in the repository, if you have closed the window, just use the button called "Go back to repository"
 ![image](https://github.com/user-attachments/assets/aabab50a-8127-459c-8805-8d591d4cb6c9)
 
-## What to do when we want to make more changes, or finally merge our branch?
+# What to do when we want to make more changes, or finally merge our branch?
 
 We can just keep working on our own individual branches over time. You can revisit a branch whenever you want until it is merged with "main" (the main version). This might be a good idea if we are working on individual targets each. 
 
@@ -60,7 +58,7 @@ When we are finished with a branch (e.g. we are done with a version of a target)
 
 For a good example of pull requests that we have used in the past, updated after opening, linked to issues, and finally merged with main, check out an old one like this https://github.com/SDGforskning/sdg-strings/pull/124
 
-### When should we merge and start a new branch?
+## When should we merge and start a new branch?
 
 This is maybe a matter of taste that we will have to figure out. But I suggest that we don't try and do too much one one branch and have a low threshold for merging. 
 
