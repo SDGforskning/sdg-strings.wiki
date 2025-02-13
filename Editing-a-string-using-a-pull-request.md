@@ -1,13 +1,13 @@
 We use pull requests to prevent issues if more than one person is working on a string, and to help us track what is happening. 
 
-# Create a branch for you to work on
+# Create a branch to work on
 
 This creates your own "copy" of the file, which will be merged with the main version once you are done.
 
 Open the file you want to work on. To the top left, in the "Files" menu, click on the dropdown button where it says "main", and in "Find or create a branch..." type the name of your branch. Click on the option that comes up, "Create branch [your name] from main". You can call it anything you want, but a good principle might be your name and an indication of what you are working on (for example "caroline sdg02" for multiple changes to this SDG, or "caroline SDG2.3" for target 3). 
 ![image](https://github.com/user-attachments/assets/a8b1be30-e635-4d57-86dc-ec5494b09a97)
 
-## How to open editing mode
+# How to open editing mode
 
 1. Check that your new branch is selected in the dropdown menu (where it said "main" before). This means that when you open the editor, you will be editing on your branch. 
 
