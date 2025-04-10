@@ -2,7 +2,8 @@ We use pull requests to prevent issues if more than one person is working on a s
 
 # Create a branch to work on
 
-This creates your own "copy" of the file, which will be merged with the main version once you are done.
+This creates your own "copy" of the file, which will be merged with the main version once you are done. See [here in the GitHub guidance about branches](https://docs.github.com/en/get-started/start-your-journey/hello-world#step-2-create-a-branch). 
+![](https://docs.github.com/assets/cb-23923/mw-1440/images/help/repository/branching.webp)
 
 Open the file you want to work on. To the top left, in the "Files" menu, click on the dropdown button where it says "main", and in "Find or create a branch..." type the name of your branch. Click on the option that comes up, "Create branch [your name] from main". You can call it anything you want, but a good principle might be your name and an indication of what you are working on (for example "caroline sdg02" for multiple changes to this SDG, or "caroline SDG2.3" for target 3). 
 ![image](https://github.com/user-attachments/assets/a8b1be30-e635-4d57-86dc-ec5494b09a97)
@@ -40,6 +41,7 @@ There are 2 steps to saving in GitHub - committing and pushing. Committing can b
 If you want to make more changes, just keep working in the files (the tabs will still be open). When you are done, repeat the process above. 
 
 To go and check back in the repository, if you have closed the window, just use the button called "Go back to repository"
+
 ![image](https://github.com/user-attachments/assets/aabab50a-8127-459c-8805-8d591d4cb6c9)
 
 # What to do when we want to make more changes, or finally merge our branch?
